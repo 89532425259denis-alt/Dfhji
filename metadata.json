@@ -1,0 +1,6 @@
+{
+  "name": "Devo+Works",
+  "description": "Companion Android App for Devo+Works Telegram Bot with complete offline support and live sync",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
